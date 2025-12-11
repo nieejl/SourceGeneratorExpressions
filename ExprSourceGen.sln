@@ -1,0 +1,42 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.3.11206.111
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExprSourceGen", "ExprSourceGen\ExprSourceGen.csproj", "{01D70C36-3EBF-081F-02DC-FF072CA95AA5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExprSourceGen.Generator", "ExprSourceGen.Generator\ExprSourceGen.Generator.csproj", "{1635F43C-BF51-F1BE-FA30-6A93B429F568}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Generated", "Generated", "{8F697B51-02A1-423A-9747-DC4A00312040}"
+	ProjectSection(SolutionItems) = preProject
+		ExprSourceGen\obj\Generated\ExprSourceGen.Generator\ExprSourceGen.Generator.ExpressionToFuncGenerator\expr_to_func.g.cs = ExprSourceGen\obj\Generated\ExprSourceGen.Generator\ExprSourceGen.Generator.ExpressionToFuncGenerator\expr_to_func.g.cs
+		ExprSourceGen\obj\Generated\ExprSourceGen.Generator\ExprSourceGen.Generator.ExpressionToFuncGenerator\GenerateCompiledAttribute.g.cs = ExprSourceGen\obj\Generated\ExprSourceGen.Generator\ExprSourceGen.Generator.ExpressionToFuncGenerator\GenerateCompiledAttribute.g.cs
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SharedModel", "SharedModel\SharedModel.csproj", "{4113B82D-2441-37FC-B9F8-B46D063C8B87}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{01D70C36-3EBF-081F-02DC-FF072CA95AA5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{01D70C36-3EBF-081F-02DC-FF072CA95AA5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{01D70C36-3EBF-081F-02DC-FF072CA95AA5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{01D70C36-3EBF-081F-02DC-FF072CA95AA5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1635F43C-BF51-F1BE-FA30-6A93B429F568}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1635F43C-BF51-F1BE-FA30-6A93B429F568}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1635F43C-BF51-F1BE-FA30-6A93B429F568}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1635F43C-BF51-F1BE-FA30-6A93B429F568}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4113B82D-2441-37FC-B9F8-B46D063C8B87}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4113B82D-2441-37FC-B9F8-B46D063C8B87}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4113B82D-2441-37FC-B9F8-B46D063C8B87}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4113B82D-2441-37FC-B9F8-B46D063C8B87}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9FCF6224-2E39-4128-BAFF-3F1DE7958351}
+	EndGlobalSection
+EndGlobal
